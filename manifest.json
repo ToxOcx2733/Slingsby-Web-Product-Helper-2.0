@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "TEST - Slingsby Web Tools",
+  "version": "1.0.1",
+  "description": "Show product codes under images and extract product codes from listing pages.",
+  "icons": {
+    "16": "Slingsby_S.png",
+    "32": "Slingsby_S.png",
+    "48": "Slingsby_S.png",
+    "128": "Slingsby_S.png"
+  },
+  "permissions": [
+    "storage",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://www.slingsby.com/*",
+	"https://release.slingsby.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "Slingsby_S.png",
+      "32": "Slingsby_S.png",
+      "48": "Slingsby_S.png",
+      "128": "Slingsby_S.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.slingsby.com/*", "https://release.slingsby.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}

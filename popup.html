@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Slingsby Web Tools</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <!-- Display Codes on PLP header and toggle button -->
+    <section>
+      <div class="header-row">
+	    <h2>Display Codes on PLP</h2>
+	    <button id="toggleBtn" title="Show/Hide Product Codes">Show</button>
+	  </div>
+    </section>
+    <hr style="margin: 24px 0;">
+    <!-- Product Code Extractor header and refresh icon -->
+    <section>
+      <div class="header-row">
+        <h2>Product Code Extractor</h2>
+        <div class="refresh-area">
+          <div id="loading-spinner">
+            <div class="spinner"></div>
+          </div>
+        </div>
+      </div>
+      <button id="export" style="margin-top:8px;" title="Export all codes on page to CSV file">Export to CSV</button>
+      <div id="results"></div>
+    </section>
+    <script src="popup.js"></script>
+  </body>
+</html>

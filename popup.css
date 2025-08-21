@@ -1,0 +1,180 @@
+body {
+  min-width: 320px;
+  min-height: 200px;
+  transition: height 0.2s;
+}
+
+.display-codes-prompt {
+  background: #f0f7ff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 8px;
+  color: #336699;
+  box-shadow: 0 1px 4px rgba(51,102,153,0.07);
+  text-align: center;
+  font-weight: 500;
+  transition: background 0.15s;
+}
+.display-codes-prompt:hover {
+  background: #e0efff;
+}
+
+h2 {
+  font-size: 1.3em;
+  margin-top: 0;
+  margin-bottom: 0;
+  font-weight: 600;
+}
+
+/* Flexbox row for header & control alignment */
+.header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+/* This container holds both the refresh button and spinner in the same spot */
+.refresh-area {
+  position: relative;
+  width: 24px; /* Must at least fit spinner/button size */
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#refresh {
+  z-index: 2;
+}
+.icon-btn {
+  background: transparent;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+}
+
+.icon-btn svg {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.icon-btn:hover svg path {
+  fill: #1a4a80;
+}
+
+
+/* Make toggle button smaller and to the right */
+#toggleBtn {
+  padding: 8px 6px;
+  font-size: 1em;
+  background: #73A235;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  min-width: 90px;
+  margin-left: 2px;
+  margin-top: 10px;
+  transition: background 0.2s;
+}
+#toggleBtn.active {
+  background: #999;
+}
+
+/* Style the icon button for refresh */
+.icon-btn {
+  background: transparent;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+.icon-btn svg {
+  display: block;
+}
+.icon-btn:hover svg path {
+  fill: #1a4a80;
+}
+
+#export {
+  padding: 8px 16px;
+  font-size: 1em;
+  background: #73A235;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  min-width: 90px;
+  margin-left: 2px;
+  transition: background 0.2s;
+}
+
+/* Style the icon button for refresh */
+.icon-btn {
+  background: transparent;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+.icon-btn svg {
+  display: block;
+}
+.icon-btn:hover svg path {
+  fill: #1a4a80;
+}
+
+/* Spinner styling: absolutely overlays the button in .refresh-area */
+#loading-spinner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 32px;
+  height: 32px;
+  display: none; /* default to hidden */
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+}
+.spinner {
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #3498db;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+button {
+  margin-right: 8px;
+  margin-bottom: 8px;
+  padding: 8px 16px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#results {
+  margin-top: 16px;
+  font-size: 14px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+/* Utility class to hide elements */
+.hidden {
+  display: none !important;
+}

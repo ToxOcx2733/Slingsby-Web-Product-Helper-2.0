@@ -1,0 +1,15 @@
+Slingsby Web Product Helper - Changelog
+===============Please do not edit=================
+==================================================
+Version 1.0.1 - 31-07-2025
+--------------------------------------------------
+- Added functionality to work with release.slingsby.com.
+
+--------------------------------------------------
+Version 1.0.0 - 03-07-2025
+--------------------------------------------------
+- Added warning when Extractor cannot be used or has encountered an error.
+- Updated UI.
+- Integrated Extract and Codes on PLP into one extension.
+- Initial release.
+
